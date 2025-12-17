@@ -1,0 +1,96 @@
+/* Navbar Background Color */
+.navbar-custom {
+    background-color: #2c3e50;
+    transition: background-color 0.3s ease;
+    z-index: 1000;
+  }
+  
+  /* Navbar Link Styling */
+  .navbar-links .nav-link {
+    color: #ecf0f1 !important;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+  
+  .navbar-links .nav-link:hover {
+    color: #3498db !important;
+    text-decoration: none;
+  }
+  
+  /* Active Nav Link */
+  .navbar-links .nav-link.active {
+    color: #3498db !important;
+    font-weight: 600;
+  }
+  
+  /* Sign In / Sign Up Buttons */
+  .navbar-custom .btn-outline-light {
+    border-radius: 30px;
+    padding: 8px 20px;
+    font-size: 16px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  .navbar-custom .btn-outline-light:hover {
+    background-color: #3498db;
+    color: #fff;
+  }
+  
+  .navbar-custom .btn-primary {
+    border-radius: 30px;
+    padding: 8px 20px;
+    font-size: 16px;
+    transition: background-color 0.3s ease, border 0.3s ease;
+  }
+  
+  .navbar-custom .btn-primary:hover {
+    background-color: #2980b9;
+    border-color: #2980b9;
+  }
+  
+  /* Navbar Brand Styling */
+  .navbar-brand {
+    color: #ecf0f1 !important;
+    font-weight: bold;
+    font-size: 30px;
+  }
+  
+  .navbar-brand:hover {
+    color: #3498db !important;
+  }
+  
+  /* Dropdown Menu */
+  .navbar-dropdown .dropdown-item {
+    font-size: 14px;
+    color: #34495e;
+  }
+  
+  .navbar-dropdown .dropdown-item:hover {
+    background-color: #3498db;
+    color: #fff;
+  }
+  
+  .navbar-toggle {
+    border-color: #ecf0f1;
+  }
+  
+  /* On Scroll Navbar Color Change */
+  .navbar-custom.scrolled {
+    background-color: #1c2833 !important;
+  }
+  
+  /* On Mobile */
+  @media (max-width: 991px) {
+    .navbar-brand {
+      font-size: 25px;
+    }
+    .navbar-links .nav-link {
+      font-size: 14px;
+    }
+    .navbar-custom .btn-outline-light, .navbar-custom .btn-primary {
+      font-size: 14px;
+      padding: 6px 15px;
+    }
+  }
+  
